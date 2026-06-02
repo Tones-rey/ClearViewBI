@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearView BI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">Clear<span>View</span> BI</div>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/diensten">Diensten</a></li>
+        <li><a href="/pakketten">Pakketten</a></li>
+        <li><a href="/demo">Dashboard Demo</a></li>
+        <li><a href="/over">Over Ons</a></li>
+        <li><a class="cta-nav" href="/contact">Gratis Consult</a></li>
+    </ul>
+</nav>
+
+{% block content %}
+{% endblock %}
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
