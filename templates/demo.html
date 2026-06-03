@@ -4,63 +4,94 @@
 
 <section class="hero">
     <div class="hero-text">
-        <h1>Dashboard Demo</h1>
-
-        <p>
-            Voorbeelden van interactieve dashboards
-            en KPI visualisaties.
-        </p>
+        <h1>Interactieve BI Dashboard Demo</h1>
+        <p>Klik op een afdeling en bekijk welke inzichten ClearView BI zichtbaar maakt.</p>
     </div>
 </section>
 
-<section class="section">
+<section class="dashboard-demo">
 
-    <div class="dashboard-showcase">
+    <div class="department-tabs">
+    <button class="dept-btn active" onclick="showDashboard('Finance', this)">Finance</button>
+    <button class="dept-btn" onclick="showDashboard('HR', this)">HR</button>
+    <button class="dept-btn" onclick="showDashboard('Sales', this)">Sales</button>
+    <button class="dept-btn" onclick="showDashboard('SupplyChain', this)">Supply Chain</button>
+    <button class="dept-btn" onclick="showDashboard('Marketing', this)">Marketing</button>
+</div>
 
-        <div class="dashboard-item">
-            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop">
+    <div class="dashboard-filters">
+        <select id="yearFilter">
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+        </select>
 
-            <div class="dashboard-content">
-                <h3>Sales Dashboard</h3>
+        <select id="regionFilter">
+            <option value="Alle">Alle regio’s</option>
+            <option value="Paramaribo">Paramaribo</option>
+            <option value="Wanica">Wanica</option>
+            <option value="Nickerie">Nickerie</option>
+        </select>
+    </div>
 
-                <p>
-                    Analyse van omzet, verkoopprestaties
-                    en groei per periode.
-                </p>
-            </div>
+    <div class="department-info">
+        <h2 id="dashboardTitle">Finance Dashboard</h2>
+        <p id="dashboardDescription">Financieel overzicht van omzet, kosten, winst en marges.</p>
+    </div>
+
+    <div class="kpi-dashboard">
+        <div class="kpi-box">
+            <h3 id="kpi1Title">Omzet</h3>
+            <p id="kpi1Value">SRD 245.000</p>
+            <span id="kpi1Sub">+24% t.o.v. vorig jaar</span>
         </div>
 
-        <div class="dashboard-item">
-            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop">
-
-            <div class="dashboard-content">
-                <h3>Finance Dashboard</h3>
-
-                <p>
-                    Inzicht in kosten, winst,
-                    cashflow en budgetten.
-                </p>
-            </div>
+        <div class="kpi-box">
+            <h3 id="kpi2Title">Kosten</h3>
+            <p id="kpi2Value">SRD 132.000</p>
+            <span id="kpi2Sub">-8% kostenontwikkeling</span>
         </div>
 
-        <div class="dashboard-item">
-            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1200&auto=format&fit=crop">
-
-            <div class="dashboard-content">
-                <h3>KPI Dashboard</h3>
-
-                <p>
-                    Realtime monitoring van
-                    belangrijke bedrijfsdoelstellingen.
-                </p>
-            </div>
+        <div class="kpi-box">
+            <h3 id="kpi3Title">Winst</h3>
+            <p id="kpi3Value">SRD 113.000</p>
+            <span id="kpi3Sub">+30% winstgroei</span>
         </div>
 
+        <div class="kpi-box">
+            <h3 id="kpi4Title">Marge</h3>
+            <p id="kpi4Value">46.1%</p>
+            <span id="kpi4Sub">Target: 30%</span>
+        </div>
+    </div>
+
+    <div class="chart-area">
+    <h2 id="chartTitle">Kwartaalontwikkeling</h2>
+
+    <div class="chart-container">
+        <canvas id="mainChart"></canvas>
+    </div>
+</div>
+    
+    </div>
+
+    <div class="insight-grid">
+        <div class="insight-card">
+            <h3>Belangrijkste inzicht</h3>
+            <p id="insight1">Q4 levert de hoogste omzetbijdrage.</p>
+        </div>
+
+        <div class="insight-card">
+            <h3>Risico / aandachtspunt</h3>
+            <p id="insight2">Kosten moeten bewaakt worden.</p>
+        </div>
+
+        <div class="insight-card">
+            <h3>Managementactie</h3>
+            <p id="insight3">Focus op winstgevende producten.</p>
+        </div>
     </div>
 
 </section>
-
-<iframe title="Power BI Museumbezoek 2023" width="1140" height="541.25" src="https://app.powerbi.com/reportEmbed?reportId=b5c98a6b-341c-4d09-98f9-285301dce4a2&autoAuth=true&ctid=948b8e5c-1d4f-4800-8b93-45de22cb5f01" frameborder="0" allowFullScreen="true"></iframe>
-
 
 {% endblock %}

@@ -2,38 +2,54 @@
 
 {% block content %}
 
-<section class="hero">
-    <div class="hero-text">
-        <h1>Over ClearView BI</h1>
+<section class="founders-section">
 
-        <p>
-            ClearView BI helpt bedrijven in Suriname
-            om data om te zetten in duidelijke inzichten,
-            betere besluitvorming en groei.
-        </p>
-    </div>
-</section>
+    <h1>De Oprichters</h1>
 
-<section class="section">
+    <div class="founders-container">
 
-    <div class="cards">
+        <div class="founder-card">
+            <img src="{{ url_for('static', filename='images/alroy.jpg') }}" alt="Alroy Toney">
 
-        <div class="card">
-            <h3>Onze Missie</h3>
+            <div class="founder-content">
+                <h2>Alroy Toney</h2>
+                <h3>Co-Founder | Data & Business Intelligence</h3>
 
-            <p>
-                Organisaties helpen om betere beslissingen
-                te nemen met behulp van data en dashboards.
-            </p>
+                <p>
+                    Alroy combineert finance, data-analyse en business intelligence om bedrijven
+                    te helpen betere beslissingen te nemen met behulp van dashboards,
+                    KPI-monitoring en datagedreven inzichten.
+                </p>
+
+                <div class="skills">
+                    <span>Power BI</span>
+                    <span>Finance</span>
+                    <span>Data Analyse</span>
+                    <span>KPI Dashboards</span>
+                </div>
+            </div>
         </div>
 
-        <div class="card">
-            <h3>Onze Visie</h3>
+        <div class="founder-card">
+            <img src="{{ url_for('static', filename='images/sanjana.jpg') }}" alt="Sanjana Ramautarsing">
 
-            <p>
-                De meest toegankelijke en innovatieve
-                BI-partner van Suriname worden.
-            </p>
+            <div class="founder-content">
+                <h2>Sanjana Ramautarsing</h2>
+                <h3>Co-Founder | Project Management & Strategy</h3>
+
+                <p>
+                    Sanjana brengt expertise in ondernemerschap, projectmanagement,
+                    operations en business development en helpt organisaties groeien
+                    door innovatie en strategische uitvoering.
+                </p>
+
+                <div class="skills">
+                    <span>Project Management</span>
+                    <span>Business Strategy</span>
+                    <span>Operations</span>
+                    <span>Marketing</span>
+                </div>
+            </div>
         </div>
 
     </div>
