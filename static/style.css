@@ -661,3 +661,109 @@ body{
     margin:5px;
     font-size:14px;
 }
+
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+   ========================= */
+
+@media(max-width: 768px){
+
+    .navbar{
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .navbar ul{
+        flex-direction: column;
+        gap: 15px;
+        padding: 0;
+    }
+
+    .logo{
+        font-size: 26px;
+    }
+
+    .hero{
+        flex-direction: column;
+        padding: 60px 25px;
+        text-align: center;
+    }
+
+    .hero h1{
+        font-size: 38px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+
+    .hero-card{
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .cards,
+    .kpi-dashboard,
+    .insight-grid{
+        grid-template-columns: 1fr;
+        display: grid;
+        padding: 30px 20px;
+    }
+
+    .card,
+    .kpi-box,
+    .insight-card{
+        width: auto;
+    }
+
+    .dashboard-demo{
+        padding: 30px 15px;
+    }
+
+    .department-tabs{
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .department-tabs button{
+        width: 100%;
+    }
+
+    .dashboard-filters{
+        flex-direction: column;
+        width: auto;
+    }
+
+    .dashboard-filters select{
+        width: 100%;
+    }
+
+    .chart-area{
+        padding: 25px 15px;
+    }
+
+    .chart-container{
+        height: 280px;
+    }
+
+    .founder-card{
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .founder-card img{
+        width: 140px;
+        height: 140px;
+    }
+
+    .founder-content h2{
+        font-size: 28px;
+    }
+
+    .founders-section h1{
+        font-size: 36px;
+    }
+}
