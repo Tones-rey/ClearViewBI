@@ -2,35 +2,33 @@
 
 {% block content %}
 
-<section class="hero">
-    <div class="hero-text">
-        <h1>Contact</h1>
+<section class="contact-section">
 
+    <div class="contact-card">
+
+        <h1>Neem contact op</h1>
         <p>
-            Neem vrijblijvend contact met ons op
-            voor een consult of demonstratie.
+            Wilt u weten hoe ClearView BI uw organisatie kan helpen met dashboards,
+            data-analyse en betere besluitvorming? Stuur ons gerust een bericht.
         </p>
-    </div>
-</section>
 
-<section class="section">
+        {% if melding %}
+            <div class="success-message">{{ melding }}</div>
+        {% endif %}
 
-    <div class="cards">
+        <form method="POST" class="contact-form">
 
-        <div class="card">
-            <h3>Email</h3>
-            <p>info@clearviewbi.sr</p>
-        </div>
+            <input type="text" name="naam" placeholder="Uw naam" required>
 
-        <div class="card">
-            <h3>Telefoon</h3>
-            <p>+597 000 0000</p>
-        </div>
+            <input type="email" name="email" placeholder="Uw e-mailadres" required>
 
-        <div class="card">
-            <h3>Locatie</h3>
-            <p>Paramaribo, Suriname</p>
-        </div>
+            <input type="text" name="bedrijf" placeholder="Bedrijfsnaam">
+
+            <textarea name="bericht" placeholder="Uw bericht" required></textarea>
+
+            <button type="submit">Verstuur bericht</button>
+
+        </form>
 
     </div>
 

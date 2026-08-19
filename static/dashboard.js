@@ -15,6 +15,13 @@ const baseDashboards = {
         "Management kan sturen op cashflow, marges en budget vs actual analyses."
     ]
 },
+    ai: {
+    insight: "De financiële prestaties verbeteren richting Q4 door stijgende omzet en dalende kosten.",
+    forecast: "Op basis van de huidige trend wordt een omzet van SRD 270.000 verwacht in het volgende kwartaal.",
+    risk: "Kosten kunnen opnieuw stijgen wanneer budgetcontrole niet strak wordt bewaakt.",
+    action: "Focus op budget vs actual monitoring en cashflow-analyse per afdeling."
+}
+,
 
     HR: {
     title: "HR Dashboard",
@@ -152,36 +159,7 @@ function updateDashboard(){
     updateChart(dashboard.labels, filteredChartData);
 }
 
-function updateChart(labels, chartData){
-    const ctx = document.getElementById("mainChart");
 
-    if(mainChart){
-        mainChart.destroy();
-    }
-
-    mainChart = new Chart(ctx, {
-        type: "line",
-        data: {
-            labels: labels,
-            datasets: [{
-                label: "Performance",
-                data: chartData,
-                borderWidth: 3,
-                tension: 0.4,
-                fill: true
-            }]
-        },
-        options: {
-            responsive: true,
-            maintainAspectRatio: false,
-            scales: {
-                y: {
-                    beginAtZero: true
-                }
-            }
-        }
-    });
-}
 
 document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("yearFilter").addEventListener("change", updateDashboard);
